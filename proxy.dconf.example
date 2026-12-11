@@ -1,4 +1,4 @@
 [Proxy]
-🇭🇰香港节点 = snell, 127.0.0.1, 46945, psk=, version=4
-🇺🇲美国节点 = snell, 127.0.0.1, 41129, psk=, version=4
-🇯🇵日本节点 = snell, 127.0.0.1, 49148, psk=, version=4
+🇭🇰HK.HKG.RFC = snell, 127.0.0.1, 46945, psk=, version=4
+🇺🇲US.SJC.VPS = snell, 127.0.0.1, 41129, psk=, version=4
+🇯🇵JP.TYO.KFC = snell, 127.0.0.1, 49148, psk=, version=4
